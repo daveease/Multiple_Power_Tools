@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: multiple-power-tools-showroom
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
